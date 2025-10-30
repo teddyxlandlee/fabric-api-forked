@@ -8,6 +8,7 @@ pluginManagement {
 			name = "Sinytra"
 			url = "https://maven.su5ed.dev/releases"
 		}
+		mavenLocal()
 		gradlePluginPortal()
 	}
 }
